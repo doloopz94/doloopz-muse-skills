@@ -1,0 +1,13 @@
+name: hallmark
+description: >-
+  Design skill for websites and app screens that look designed, not
+  generated. Hard floor against AI-slop defaults (tokens only, no eyebrow,
+  no tracked-caps labels, no purple-blue gradient, no invented metrics),
+  fifty material themes dealt per build, job-first page anatomy, and a
+  real-browser lint (sloplint) plus fresh-eyes review before shipping.
+  Use when the user asks to build or design a website, app or page, or names
+  Hallmark; `redesign <path>` rebuilds an existing page keeping its content
+  and wiring, `audit <path>` only reports. Bahasa Indonesia.
+version: 2.0.0
+source: https://github.com/Nutlope/hallmark
+license: MIT
