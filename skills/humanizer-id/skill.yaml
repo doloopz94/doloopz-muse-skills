@@ -1,0 +1,13 @@
+name: humanizer-id
+description: >-
+  Penyunting bahasa Indonesia akademik dan profesional agar terasa manusiawi:
+  membersihkan kalke terjemahan mesin, memangkas verba ringan, menata ritme
+  kalimat, dan menjaga integritas fakta (angka, data, modalitas) tanpa
+  mengarang. Mode: akademik ketat, esai/opini, bisnis/eksekutif, koreksi
+  minimal. Preset kampus termasuk UDINUS. Sub-skill jurnal untuk naskah
+  Scopus/SINTA. Dipakai saat menulis atau menyunting naskah Indonesia
+  (skripsi, tesis, paper, jurnal, laporan) yang terasa kaku atau berbau
+  terjemahan mesin. Bahasa Indonesia.
+version: 1.5.1
+source: https://github.com/apissaj/humanizer-id
+license: MIT
