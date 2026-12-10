@@ -1,0 +1,13 @@
+name: bang-motion
+description: >-
+  Membangun motion graphic sinematik di browser (promo video, opener, intro,
+  bumper, kinetic typography, explainer 16:9 atau 9:16) memakai HTML + CSS +
+  GSAP (+ Three.js bila perlu), dengan hasil yang bergerak seperti video
+  sungguhan — bukan slide presentasi. Deliverable satu index.html (autoplay +
+  loop, ?debug=1 untuk scrub), export MP4 frame-by-frame bila diminta.
+  Gunakan setiap kali user meminta video promo, opener, intro animasi,
+  motion graphic, bumper, kinetic typography, animasi teks sinematik,
+  explainer, atau mengeluh animasi web terasa seperti PPT. Bahasa Indonesia.
+version: 1.19.0
+source: https://github.com/bangtutorial/bang-motion
+license: MIT
