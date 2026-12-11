@@ -63,6 +63,12 @@ A Muse skill is a folder containing a `SKILL.md` (plus supporting files) placed 
 | **impeccable** *(Apache 2.0, pbakaus)* | 23 frontend design commands + a 61-rule "AI slop" detector | "Audit this page — what looks AI-generated?" |
 | **hallmark** *(MIT, Hallmark contributors)* | Web design that looks human-designed, not generated | "Redesign this landing page, anti-template" |
 | **ui-references** | Anti-slop design references: services & template catalogs to borrow design language from | "Find me a smooth dashboard reference" |
+| **frontend-design** *(Apache 2.0, Anthropics)* | Distinctive, production-grade frontend interfaces; anti-slop design guidance | "Design this landing page so it doesn't look AI-generated" |
+| **design** *(MIT, NextLevelBuilder)* | Unified design skill: brand, tokens, UI, logo, CIP, slides, banners, social photos, icons | "Design a brand package for this startup" |
+| **design-system** *(MIT, NextLevelBuilder)* | Design tokens & component specs: three-layer tokens, CSS variables, spacing/typography scales | "Build design tokens for this brand" |
+| **brand** *(MIT, NextLevelBuilder)* | Brand identity, voice, messaging frameworks, asset management, consistency | "Define the brand identity for this product" |
+| **brand-guidelines** *(Apache 2.0, Anthropics)* | Applies Anthropic's official brand colors and typography to artifacts | "Style this deck with Anthropic's brand look" |
+| **pptx** *(Apache 2.0, Anthropics)* | Create, edit and read PowerPoint presentations with design guidance, palettes & typography pairings | "Build a deck from this outline" |
 
 ## 🧭 Agent operations & office (MIT, Awesome Muse Skills)
 
@@ -84,8 +90,10 @@ The complete 15-skill [Superpowers](https://github.com/obra/superpowers) framewo
 |---|---|---|
 | **taste-skill** *(MIT, Leonxlnx)* | Anti-slop frontend taste: art direction + real-browser check (binary photo assets omitted — see upstream) | "Build a company site that doesn't look AI-generated" |
 | **animate** *(MIT, cth9191)* | Short procedural canvas animations rendered to MP4, many visual styles | "Animate this explainer in cut-paper style" |
+| **banner-design** *(MIT, NextLevelBuilder)* | High-impact banners, posters, billboards, headers, thumbnails, social creatives (22 styles) | "Design a banner for this event, 3540×1080" |
+| **canvas-design** *(Apache 2.0, Anthropics)* | Visually-driven poster/art artifacts from a design philosophy, as PDF/PNG (fonts not included — get them upstream) | "Create a poster as a piece of art" |
 
-**Total: 65 skills** in this collection.
+**Total: 73 skills** in this collection.
 
 ## 📜 License & attribution
 
@@ -102,6 +110,8 @@ The complete 15-skill [Superpowers](https://github.com/obra/superpowers) framewo
   - Superpowers (15 skills) — MIT © Jesse Vincent — https://github.com/obra/superpowers
   - taste-skill — MIT © Leonxlnx — https://github.com/Leonxlnx/taste-skill
   - animate — MIT © cth9191 — https://github.com/cth9191/animate
+  - banner-design, design, brand, design-system — MIT © Next Level Builder — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  - frontend-design, canvas-design, pptx, brand-guidelines — Apache 2.0 © Anthropic — https://github.com/anthropics/skills
 - Binary files (fonts, images, PPT templates) are not included in this repo; get them from the source repos if needed.
 - Skills with unclear licenses or no-redistribution terms were **deliberately left out** — this collection only contains license-clean material.
 
@@ -113,7 +123,7 @@ Don't use Muse yet? Start with referral code **`DQD5OE`**.
 
 ## 📚 Full catalog — the whole setup, honestly labeled
 
-This Muse setup was catalogued at **119 skills** on 5 Dec 2026 (57 built-in + 47 custom + 15 Superpowers) and has grown since. Verified today: **127 entries** — **65 skills included in full in this repo** (the tables above, under `skills/`) plus **62 catalog-only entries** below. Catalog-only means the name is listed here, but the skill's contents are **not** copied into this repo — get them from their official source.
+This Muse setup was catalogued at **119 skills** on 5 Dec 2026 (57 built-in + 47 custom + 15 Superpowers) and has grown since. Verified today: **135 entries** — **73 skills included in full in this repo** (the tables above, under `skills/`) plus **62 catalog-only entries** below. Catalog-only means the name is listed here, but the skill's contents are **not** copied into this repo — get them from their official source.
 
 ### Catalog-only: custom skills held back for license reasons (5)
 

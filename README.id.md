@@ -63,6 +63,12 @@ Skill Muse adalah folder berisi `SKILL.md` (+ file pendukung) yang ditaruh di wo
 | **impeccable** *(Apache 2.0, pbakaus)* | 23 perintah desain frontend + detektor "AI slop" 61 aturan | "Audit halaman ini, mana yang kelihatan buatan AI?" |
 | **hallmark** *(MIT, Hallmark contributors)* | Desain web yang kelihatan dirancang manusia, bukan digenerate | "Redesign landing page ini, anti-template" |
 | **ui-references** | Referensi desain anti-slop: layanan & katalog template untuk di-ATM bahasa desainnya | "Cari referensi dashboard yang halus" |
+| **frontend-design** *(Apache 2.0, Anthropics)* | Interface frontend khas kelas produksi; panduan desain anti-slop | "Desain landing page ini supaya tidak kelihatan buatan AI" |
+| **design** *(MIT, NextLevelBuilder)* | Skill desain terpadu: brand, token, UI, logo, CIP, slide, banner, foto sosmed, ikon | "Desainkan paket brand untuk startup ini" |
+| **design-system** *(MIT, NextLevelBuilder)* | Token desain & spesifikasi komponen: token tiga lapis, variabel CSS, skala spasi/tipografi | "Bangun design token untuk brand ini" |
+| **brand** *(MIT, NextLevelBuilder)* | Identitas brand, voice, framework pesan, manajemen aset, konsistensi | "Tentukan identitas brand produk ini" |
+| **brand-guidelines** *(Apache 2.0, Anthropics)* | Menerapkan warna & tipografi resmi brand Anthropic ke artefak | "Gayakan deck ini dengan tampilan brand Anthropic" |
+| **pptx** *(Apache 2.0, Anthropics)* | Buat, edit, dan baca presentasi PowerPoint dengan panduan desain, palet & pasangan tipografi | "Bikin deck dari outline ini" |
 
 ## 🧭 Operasional agent & kantor (MIT, Awesome Muse Skills)
 
@@ -84,8 +90,10 @@ Framework [Superpowers](https://github.com/obra/superpowers) lengkap 15 skill: `
 |---|---|---|
 | **taste-skill** *(MIT, Leonxlnx)* | Selera frontend anti-slop: art direction + cek browser nyata (aset foto biner tidak disertakan — lihat upstream) | "Bikin situs perusahaan yang tidak kelihatan buatan AI" |
 | **animate** *(MIT, cth9191)* | Animasi canvas prosedural singkat jadi MP4, banyak gaya visual | "Animasikan explainer ini gaya cut-paper" |
+| **banner-design** *(MIT, NextLevelBuilder)* | Banner, poster, billboard, header, thumbnail, kreatif sosmed berdampak tinggi (22 gaya) | "Desain banner acara ini, 3540×1080" |
+| **canvas-design** *(Apache 2.0, Anthropics)* | Poster/karya seni visual dari filosofi desain, jadi PDF/PNG (font tidak disertakan — ambil dari upstream) | "Bikin poster sebagai karya seni" |
 
-**Total: 65 skill** di koleksi ini.
+**Total: 73 skill** di koleksi ini.
 
 ## 📜 Lisensi & atribusi
 
@@ -102,6 +110,8 @@ Framework [Superpowers](https://github.com/obra/superpowers) lengkap 15 skill: `
   - Superpowers (15 skill) — MIT © Jesse Vincent — https://github.com/obra/superpowers
   - taste-skill — MIT © Leonxlnx — https://github.com/Leonxlnx/taste-skill
   - animate — MIT © cth9191 — https://github.com/cth9191/animate
+  - banner-design, design, brand, design-system — MIT © Next Level Builder — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  - frontend-design, canvas-design, pptx, brand-guidelines — Apache 2.0 © Anthropic — https://github.com/anthropics/skills
 - File biner (font, gambar, template PPT) tidak disertakan di repo ini; ambil dari repo sumbernya bila perlu.
 - Skill yang lisensinya tidak jelas atau melarang redistribusi **sengaja tidak dimasukkan** — koleksi ini hanya berisi yang bersih secara lisensi.
 
@@ -113,7 +123,7 @@ Belum pakai Muse? Mulai dengan kode referral **`DQD5OE`**.
 
 ## 📚 Katalog lengkap — seluruh setup, ditandai jujur
 
-Setup Muse ini terkatalog **119 skill** pada 5 Des 2026 (57 bawaan + 47 custom + 15 Superpowers) dan bertambah sejak itu. Terverifikasi hari ini: **127 entri** — **65 skill disertakan penuh di repo ini** (tabel-tabel di atas, di folder `skills/`) plus **62 entri katalog saja** di bawah. Katalog saja artinya namanya tercantum di sini, tapi isi skill-nya **tidak** disalin ke repo ini — ambil dari sumber resminya.
+Setup Muse ini terkatalog **119 skill** pada 5 Des 2026 (57 bawaan + 47 custom + 15 Superpowers) dan bertambah sejak itu. Terverifikasi hari ini: **135 entri** — **73 skill disertakan penuh di repo ini** (tabel-tabel di atas, di folder `skills/`) plus **62 entri katalog saja** di bawah. Katalog saja artinya namanya tercantum di sini, tapi isi skill-nya **tidak** disalin ke repo ini — ambil dari sumber resminya.
 
 ### Katalog saja: skill custom yang ditahan karena lisensi (5)
 
