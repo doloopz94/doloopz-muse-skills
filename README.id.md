@@ -93,7 +93,26 @@ Framework [Superpowers](https://github.com/obra/superpowers) lengkap 15 skill: `
 | **banner-design** *(MIT, NextLevelBuilder)* | Banner, poster, billboard, header, thumbnail, kreatif sosmed berdampak tinggi (22 gaya) | "Desain banner acara ini, 3540×1080" |
 | **canvas-design** *(Apache 2.0, Anthropics)* | Poster/karya seni visual dari filosofi desain, jadi PDF/PNG (font tidak disertakan — ambil dari upstream) | "Bikin poster sebagai karya seni" |
 
-**Total: 73 skill** di koleksi ini.
+## 🚀 Dari ECC (MIT, affaan-m)
+
+12 skill diadopsi 13 Des 2026 dari [affaan-m/ECC](https://github.com/affaan-m/ECC) — sistem agent-harness (328 skill) — dipilih untuk mengajar, konten, dan skripsi. Tiap folder menyimpan `LICENSE` + atribusi:
+
+| Skill | Fungsinya |
+|---|---|
+| **kotlin-patterns** | Kotlin idiomatik: null safety, coroutines/Flow, sealed class, DSL builder |
+| **android-clean-architecture** | Struktur modul Android/KMP, UseCase, Repository, data layer |
+| **content-engine** | Sistem konten native per platform tanpa menghilangkan suara penulis |
+| **crosspost** | Distribusi multi-platform, tidak pernah copy identik per platform |
+| **short-video-distribution** | Kirim satu video vertikal ke TikTok/Shorts/Reels, caption native + persetujuan |
+| **article-writing** | Tulisan panjang bersuara khas, bukti mengalahkan kata sifat |
+| **market-research** | Riset ber-atribusi sumber yang berakhir pada keputusan |
+| **security-review** | Checklist keamanan auth, input, secret, API, pembayaran |
+| **mysql-patterns** | Skema, indeks, transaksi, pooling MySQL/MariaDB |
+| **dashboard-builder** | Dashboard monitoring yang menjawab pertanyaan operator |
+| **frontend-patterns** | Pola komponen, state, performa React/Next.js |
+| **accessibility** | WCAG 2.2 AA untuk web, iOS, Android |
+
+**Total: 85 skill** di koleksi ini.
 
 ## 📜 Lisensi & atribusi
 
@@ -123,7 +142,7 @@ Belum pakai Muse? Mulai dengan kode referral **`DQD5OE`**.
 
 ## 📚 Katalog lengkap — seluruh setup, ditandai jujur
 
-Setup Muse ini terkatalog **119 skill** pada 5 Des 2026 (57 bawaan + 47 custom + 15 Superpowers) dan bertambah sejak itu. Terverifikasi hari ini: **135 entri** — **73 skill disertakan penuh di repo ini** (tabel-tabel di atas, di folder `skills/`) plus **62 entri katalog saja** di bawah. Katalog saja artinya namanya tercantum di sini, tapi isi skill-nya **tidak** disalin ke repo ini — ambil dari sumber resminya.
+Setup Muse ini terkatalog **119 skill** pada 5 Des 2026 (57 bawaan + 47 custom + 15 Superpowers) dan bertambah sejak itu. Terverifikasi hari ini: **147 entri** — **85 skill disertakan penuh di repo ini** (tabel-tabel di atas, di folder `skills/`) plus **62 entri katalog saja** di bawah. Katalog saja artinya namanya tercantum di sini, tapi isi skill-nya **tidak** disalin ke repo ini — ambil dari sumber resminya.
 
 ### Katalog saja: skill custom yang ditahan karena lisensi (5)
 

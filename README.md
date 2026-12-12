@@ -93,7 +93,26 @@ The complete 15-skill [Superpowers](https://github.com/obra/superpowers) framewo
 | **banner-design** *(MIT, NextLevelBuilder)* | High-impact banners, posters, billboards, headers, thumbnails, social creatives (22 styles) | "Design a banner for this event, 3540×1080" |
 | **canvas-design** *(Apache 2.0, Anthropics)* | Visually-driven poster/art artifacts from a design philosophy, as PDF/PNG (fonts not included — get them upstream) | "Create a poster as a piece of art" |
 
-**Total: 73 skills** in this collection.
+## 🚀 From ECC (MIT, affaan-m)
+
+12 skills adopted 13 Dec 2026 from [affaan-m/ECC](https://github.com/affaan-m/ECC) — the agent-harness system (328 skills) — chosen for teaching, content, and thesis work. Each folder keeps its `LICENSE` + attribution:
+
+| Skill | What it does |
+|---|---|
+| **kotlin-patterns** | Idiomatic Kotlin: null safety, coroutines/Flow, sealed classes, DSL builders |
+| **android-clean-architecture** | Android/KMP module structure, UseCases, Repositories, data layer |
+| **content-engine** | Platform-native content systems without flattening your voice |
+| **crosspost** | Multi-platform distribution, never identical copy per platform |
+| **short-video-distribution** | Ship one vertical video to TikTok/Shorts/Reels with native captions + approval |
+| **article-writing** | Long-form writing in a distinctive voice, proof over adjectives |
+| **market-research** | Source-attributed research that ends in a decision |
+| **security-review** | Auth, input, secrets, API and payment security checklist |
+| **mysql-patterns** | MySQL/MariaDB schema, indexing, transactions, pooling |
+| **dashboard-builder** | Monitoring dashboards that answer operator questions, not vanity boards |
+| **frontend-patterns** | React/Next.js component, state, and performance patterns |
+| **accessibility** | WCAG 2.2 AA across web, iOS, Android |
+
+**Total: 85 skills** in this collection.
 
 ## 📜 License & attribution
 
@@ -123,7 +142,7 @@ Don't use Muse yet? Start with referral code **`DQD5OE`**.
 
 ## 📚 Full catalog — the whole setup, honestly labeled
 
-This Muse setup was catalogued at **119 skills** on 5 Dec 2026 (57 built-in + 47 custom + 15 Superpowers) and has grown since. Verified today: **135 entries** — **73 skills included in full in this repo** (the tables above, under `skills/`) plus **62 catalog-only entries** below. Catalog-only means the name is listed here, but the skill's contents are **not** copied into this repo — get them from their official source.
+This Muse setup was catalogued at **119 skills** on 5 Dec 2026 (57 built-in + 47 custom + 15 Superpowers) and has grown since. Verified today: **147 entries** — **85 skills included in full in this repo** (the tables above, under `skills/`) plus **62 catalog-only entries** below. Catalog-only means the name is listed here, but the skill's contents are **not** copied into this repo — get them from their official source.
 
 ### Catalog-only: custom skills held back for license reasons (5)
 
